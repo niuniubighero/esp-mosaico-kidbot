@@ -1,0 +1,20 @@
+# Keep the OTA writer only in the retained factory Recovery image. The normal
+# application exposes the enter-Recovery RPC through iris_ota_support_start().
+# CONFIG_ESP_IRIS_OTA is not set
+CONFIG_ESP_IRIS_USB_PRODUCT="ESP-Iris Mosaico kidbot"
+CONFIG_ESP_IRIS_HEALTH_TIMEOUT_MS=45000
+
+# The retained bootloader window is only 24 KiB. sdkconfig.defaults already
+# asks for no bootloader log, but a regenerated sdkconfig still selected ERROR
+# and produced 0x6120 bytes. Pin the choice in this later defaults fragment so
+# a clean configure deterministically keeps the bootloader below the limit.
+CONFIG_BOOTLOADER_LOG_LEVEL_NONE=y
+
+# The UI keeps only ~45 KiB of internal heap free at idle. With mbedTLS's
+# default internal allocation, the first HTTPS handshake fails at
+# mbedtls_ssl_setup with PSA_ERROR_INSUFFICIENT_MEMORY (-0x008D). Put TLS
+# buffers in the 24 MiB PSRAM instead; the device's local Wi-Fi/Harness link
+# is otherwise fine and plain HTTP works. (Product choice: acceptable for this
+# prototype; review external-memory threat model before production.)
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+# CONFIG_MBEDTLS_INTERNAL_MEM_ALLOC is not set
