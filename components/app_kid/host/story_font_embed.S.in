@@ -1,0 +1,7 @@
+.section .rdata,"dr"
+.global bridge_dynamic_font_start
+.global bridge_dynamic_font_end
+.balign 16
+bridge_dynamic_font_start:
+.incbin "@STORY_FONT_PATH@"
+bridge_dynamic_font_end:

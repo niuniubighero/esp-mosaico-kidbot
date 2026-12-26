@@ -1,0 +1,24 @@
+{
+  "actions": [
+    {"type": "wait", "frames": 25},
+    {"type": "screenshot", "path": "docs/design/sim_01_idle_black.png"},
+    {"type": "down", "x": 240, "y": 220},
+    {"type": "wait", "frames": 50},
+    {"type": "screenshot", "path": "docs/design/sim_03_hold_listen.png"},
+    {"type": "up", "x": 240, "y": 220, "wait": 60},
+    {"type": "screenshot", "path": "docs/design/sim_05_speaking.png"},
+    {"type": "down", "x": 240, "y": 28},
+    {"type": "wait", "frames": 90},
+    {"type": "screenshot", "path": "docs/design/sim_06_ai_ring.png"},
+    {"type": "wait", "frames": 180},
+    {"type": "up", "x": 240, "y": 28, "wait": 20},
+    {"type": "screenshot", "path": "docs/design/sim_07_settings_black.png"},
+    {"type": "tap", "x": 365, "y": 250, "wait": 15},
+    {"type": "tap", "x": 207, "y": 370, "wait": 15},
+    {"type": "screenshot", "path": "docs/design/sim_08_settings_green_textoff.png"},
+    {"type": "tap", "x": 405, "y": 370, "wait": 15},
+    {"type": "screenshot", "path": "docs/design/sim_09_settings_purple.png"},
+    {"type": "tap", "x": 240, "y": 434, "wait": 20},
+    {"type": "screenshot", "path": "docs/design/sim_10_home_purple.png"}
+  ]
+}
