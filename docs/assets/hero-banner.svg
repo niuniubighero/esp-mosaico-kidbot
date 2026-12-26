@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Kidbot - ESP-Mosaico Grok Ball AI Companion">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0E1525"/>
+      <stop offset="100%" stop-color="#141126"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ADE0E0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ADE0E0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B475E0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#B475E0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#ADE0E0"/>
+      <stop offset="80%" stop-color="#C7E0AD"/>
+      <stop offset="100%" stop-color="#E9D5FF"/>
+    </linearGradient>
+    <linearGradient id="bezelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <style>
+      .float-device { animation: floatY 4.8s ease-in-out infinite; }
+      .eye-gaze { animation: gazeShift 7.2s ease-in-out infinite; }
+      .eye-blink {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blink 5.0s ease-in-out infinite;
+      }
+      .detent-pulse { animation: detentGlow 3.6s ease-in-out infinite; }
+      .status-dot { animation: statusPulse 2.2s ease-in-out infinite; }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes gazeShift {
+        0%, 100% { transform: translate(0px, 0px); }
+        28% { transform: translate(5px, -2px); }
+        60% { transform: translate(-4px, 2px); }
+        82% { transform: translate(2px, -1px); }
+      }
+      @keyframes blink {
+        0%, 44%, 48%, 100% { transform: scaleY(1); }
+        46% { transform: scaleY(0.06); }
+      }
+      @keyframes detentGlow {
+        0%, 70%, 100% { opacity: 0.25; }
+        85% { opacity: 0.9; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bgGrad)"/>
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 72 H1200 M0 144 H1200 M0 216 H1200 M0 288 H1200"/>
+    <path d="M120 0 V360 M240 0 V360 M360 0 V360 M480 0 V360 M600 0 V360 M720 0 V360 M840 0 V360 M960 0 V360 M1080 0 V360"/>
+  </g>
+  <circle cx="240" cy="180" r="190" fill="url(#glowLeft)"/>
+  <circle cx="980" cy="120" r="220" fill="url(#glowRight)"/>
+
+  <!-- Left: Real ESP-Mosaico 480x480 R60 OLED + Exact Pure Two-Eye Grok Ball Face -->
+  <g class="float-device" transform="translate(115, 58)">
+    <!-- Physical Top-Right AI Button -->
+    <rect x="166" y="-6" width="38" height="7" rx="3.5" fill="#64748B"/>
+    <rect class="detent-pulse" x="172" y="-5" width="26" height="3" rx="1.5" fill="#ADE0E0"/>
+
+    <!-- Device Bezel & R60 OLED Screen -->
+    <rect x="0" y="0" width="244" height="244" rx="54" fill="url(#bezelGrad)" stroke="#475569" stroke-width="2"/>
+    <rect x="12" y="12" width="220" height="220" rx="44" fill="#000000" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Exact 2x48 Grok Ball Idle Eye Polygons (from tools/grok_seed.json) -->
+    <g class="eye-gaze">
+      <g class="eye-blink">
+        <path d="M106.2,83.6 L108.5,83.8 L110.6,84.4 L112.6,85.3 L114.4,86.7 L115.8,88.4 L117.0,90.4 L118.0,92.4 L119.0,94.4 L119.9,96.4 L120.9,98.5 L121.8,100.5 L122.8,102.5 L123.7,104.6 L124.5,106.7 L125.4,108.8 L126.2,110.9 L126.8,113.0 L126.9,115.3 L126.4,117.5 L125.4,119.5 L124.0,121.2 L122.1,122.4 L120.0,123.2 L117.8,123.5 L115.6,123.3 L113.5,122.6 L111.5,121.5 L109.9,120.0 L108.5,118.2 L107.5,116.2 L106.6,114.1 L105.8,112.1 L104.9,110.0 L104.0,107.9 L103.1,105.9 L102.1,103.8 L101.2,101.8 L100.2,99.8 L99.2,97.8 L98.2,95.8 L97.4,93.7 L97.1,91.5 L97.4,89.2 L98.4,87.2 L100.0,85.6 L101.9,84.4 L104.0,83.8 Z" fill="#FFFFFF"/>
+        <path d="M149.4,75.1 L151.3,75.6 L153.1,76.4 L154.7,77.6 L156.2,78.9 L157.6,80.4 L158.7,82.0 L159.8,83.7 L160.7,85.5 L161.7,87.4 L162.5,89.2 L163.4,91.1 L164.2,92.9 L165.0,94.8 L165.8,96.7 L166.6,98.6 L167.3,100.5 L167.9,102.5 L168.6,104.4 L169.0,106.4 L169.2,108.5 L168.9,110.5 L168.2,112.4 L166.7,113.8 L164.8,114.1 L162.9,113.7 L161.2,112.8 L159.6,111.5 L158.3,110.0 L157.2,108.4 L156.2,106.5 L155.5,104.6 L154.8,102.7 L154.1,100.8 L153.4,98.9 L152.7,96.9 L151.9,95.1 L151.1,93.2 L150.2,91.3 L149.4,89.4 L148.5,87.6 L147.6,85.8 L146.6,84.0 L145.7,82.2 L145.1,80.2 L145.0,78.1 L145.8,76.3 L147.4,75.2 Z" fill="#FFFFFF"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right: Title, Accurate Specs & 6 Exact Theme Swatches -->
+  <g transform="translate(425, 76)">
+    <rect x="0" y="0" width="290" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <circle class="status-dot" cx="18" cy="15" r="4.5" fill="#30D158"/>
+    <text x="32" y="20" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" letter-spacing="0.4">ESP-MOSAICO · ESP32-S31 · ESP-GSP 1.5.1</text>
+
+    <text x="0" y="92" fill="url(#titleGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="60" font-weight="800" letter-spacing="-1">Kidbot</text>
+    <text x="214" y="88" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="500">儿童互动表情机器人</text>
+
+    <text x="0" y="130" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400">纯双眼 Grok Ball 30 Hz 矢量形变 · 4 页控制中心 · 端云双层儿童安全护栏</text>
+
+    <g transform="translate(0, 154)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="166" height="34" rx="10" fill="#172236" stroke="#2D3F5E" stroke-width="1"/>
+      <text x="16" y="22" fill="#ADE0E0">✦ 32 种 Grok Ball 表情</text>
+
+      <rect x="178" y="0" width="162" height="34" rx="10" fill="#172236" stroke="#2D3F5E" stroke-width="1"/>
+      <text x="194" y="22" fill="#C7E0AD">✦ 4 页 iOS 控制中心</text>
+
+      <rect x="352" y="0" width="166" height="34" rx="10" fill="#172236" stroke="#2D3F5E" stroke-width="1"/>
+      <text x="368" y="22" fill="#DFE0AD">✦ 2–6 岁分龄安全门</text>
+
+      <rect x="530" y="0" width="144" height="34" rx="10" fill="#172236" stroke="#2D3F5E" stroke-width="1"/>
+      <text x="546" y="22" fill="#E9D5FF">✦ PC/真机同源 C</text>
+    </g>
+
+    <g transform="translate(0, 210)">
+      <text x="0" y="14" fill="#64748B" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="1">6 DYNAMIC THEMES</text>
+      <g transform="translate(152, 0)">
+        <circle cx="10" cy="10" r="9" fill="#000000" stroke="#64748B" stroke-width="1.5"/>
+        <circle cx="38" cy="10" r="9" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+        <circle cx="66" cy="10" r="9" fill="#C7E0AD" stroke="#64748B" stroke-width="1"/>
+        <circle cx="94" cy="10" r="9" fill="#DFE0AD" stroke="#64748B" stroke-width="1"/>
+        <circle cx="122" cy="10" r="9" fill="#ADE0E0" stroke="#64748B" stroke-width="1"/>
+        <circle cx="150" cy="10" r="9" fill="#B475E0" stroke="#64748B" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
